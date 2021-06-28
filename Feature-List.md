@@ -1,6 +1,6 @@
 # APP NAME - TBD
 
-TBD is an application that makes filtered queries to an online movie database called, wait for it, The Movie Database, or [TMDb](https://www.themoviedb.org/)). Queries to TMDb are filtered based upon what kind of pizza you are having. Users of TBD can utilize the following features of the app:
+TBD is an application that makes filtered queries to an online movie database called, wait for it, The Movie Database (or [TMDb](https://www.themoviedb.org/)). Queries to TMDb are filtered based upon what kind of pizza you are having. Users of TBD can utilize the following features of the app:
 
 ## Account Creation & Updating
 Users can create, updated, and delete their TBD accounts.
