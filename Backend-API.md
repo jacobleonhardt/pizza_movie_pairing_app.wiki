@@ -11,9 +11,9 @@ This is a list of backend API routes and methods used to create, update, and del
 
 ## New Pairing
 * DISPLAY FORM: `GET /:id/new`
+    * Result will be displayed on `/:id/new` in place of form.
 * SUBMIT FORM: `POST /:id/new`
     * Will make a call to TMDb API
-    * Result will be displayed on `/:id/new` in place of form.
 
 ## Previous Pairings
 * DISPLAY: `GET /:id/previous`
