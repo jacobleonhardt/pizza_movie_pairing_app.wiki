@@ -5,20 +5,20 @@ This is a list of backend API routes and methods used to create, update, and del
 * DISPLAY: `GET /`
 
 ## User Profile
-* DISPLAY: `GET /:id`
-* UPDATE: `PUT /:id/edit`
-* REMOVE: `DELETE /:id/delete`
+* DISPLAY: `GET /:user_id`
+    * Previous Pairings will also be displayed on Profile.
+* UPDATE: `PUT /:user_id/edit`
+* REMOVE: `DELETE /:user_id/delete`
 
 ## New Pairing
-* DISPLAY FORM: `GET /:id/new`
-    * Result will be displayed on `/:id/new` in place of form.
-* SUBMIT FORM: `POST /:id/new`
+* DISPLAY FORM: `GET /:user_id/new`
+    * Result will be displayed on `/:user_id/new` in place of form.
+* SUBMIT FORM: `POST /:user_id/new`
     * Will make a call to TMDb API
 
 ## Previous Pairings
-* DISPLAY: `GET /:id/previous`
-* REMOVE: `DELETE /:id/previous/delete`
+* DISPLAY: `GET /:user_id/`
+* REMOVE: `DELETE /:user_id/delete/:pairing_id`
 
 ## Review Pairings
-* DISPLAY: `GET /:id/previous`
-* VOTE: `PATCH /:id/previous`
+* VOTE: `PATCH /:user_id/:pairing_id`
