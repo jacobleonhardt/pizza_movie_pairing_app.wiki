@@ -13,10 +13,11 @@ This is a list of frontend routes used to navigate TBD. These links will be foun
 
 ## INTERIOR PAGES
 * PROFILE: `/:id`
+* PREVIOUS PAIRINGS: `/:id`
 * EDIT PROFILE: `/:id/edit`
     * Redirects to `/:id` upon successful update.
 * DELETE PROFILE: `/:id/edit`
     * Redirects to `/create` upon successful deletion.
 * NEW PAIRING: `/:id/new`
-* PREVIOUS PAIRINGS: `/:id/previous`
+
 
