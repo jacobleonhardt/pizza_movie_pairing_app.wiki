@@ -1,4 +1,4 @@
-This is a list of frontend routes used to navigate TBD. These links will be found in the navigation bar.
+This is a list of frontend routes used to navigate pieflix. These links will be found in the navigation bar.
 
 ***
 
