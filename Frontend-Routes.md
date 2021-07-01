@@ -14,9 +14,9 @@ This is a list of frontend routes used to navigate pieflix. These links will be 
 ## INTERIOR PAGES
 * PROFILE: `/`
 * PREVIOUS PAIRINGS: `/`
-* EDIT PROFILE: `/edit`
+* EDIT PROFILE: `/account`
     * Redirects to `/` upon successful update.
-* DELETE PROFILE: `/edit`
+* DELETE PROFILE: `/account`
     * Redirects to `/create` upon successful deletion.
 * NEW PAIRING: `/pair`
 
