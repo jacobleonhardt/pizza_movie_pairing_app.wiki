@@ -11,9 +11,9 @@ This is a list of backend API routes and methods used to create, update, and del
 * REMOVE: `DELETE /:user_id/delete`
 
 ## New Pairing
-* DISPLAY FORM: `GET /:user_id/new`
-    * Result will be displayed on `/:user_id/new` in place of form.
-* SUBMIT FORM: `POST /:user_id/new`
+* DISPLAY FORM: `GET /pair/:user_id/`
+    * Result will be displayed on `/pair` in place of form.
+* SUBMIT FORM: `POST /pair/new/:user_id/:pizza_place`
     * Will make a call to TMDb API
 
 ## Previous Pairings
