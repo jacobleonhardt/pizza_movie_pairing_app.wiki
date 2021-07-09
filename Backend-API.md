@@ -7,8 +7,8 @@ This is a list of backend API routes and methods used to create, update, and del
 ## User Profile
 * DISPLAY: `GET /`
     * Previous Pairings will also be displayed on Profile.
-* UPDATE: `PUT /:user_id/edit`
-* REMOVE: `DELETE /:user_id/delete`
+* UPDATE: `PUT or PATCH /auth/update/:user_id`
+* REMOVE: `DELETE /auth/delete/:user_id`
 
 ## New Pairing
 * DISPLAY FORM: `GET /pair/`
