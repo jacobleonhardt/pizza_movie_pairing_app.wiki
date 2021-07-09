@@ -20,7 +20,7 @@ This is a list of backend API routes and methods used to create, update, and del
 
 ## Previous Pairings
 * DISPLAY: `GET /:user_id/`
-* REMOVE: `DELETE /:user_id/delete/:pairing_id`
+* REMOVE: `DELETE /delete/:pairing_id`
 
 ## Review Pairings
 * VOTE: `GET /:user_id/:vote/:user_id/:pairing_id`
