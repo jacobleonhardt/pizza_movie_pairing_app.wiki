@@ -20,9 +20,11 @@ While logged in, users can view previous movies the app has suggested based off 
 ## Thumbs Up/Thumbs Down
 In the Previous Pairings view, users can also mark the previous pairing as good (thumbs up) or bad (thumbs down).
 
+## Share on Social
+Users have the ability to share pizza-movie pairings on Facebook, Twitter, and Reddit.
+
 ## Future Features
 Future features of pieflix may include:
 * More in-depth form, which will ask for more specifics about the user and their pizza selection in order to make a more refined query to the database.
 * Ability to do a "SafeSearch" for movies that will be appropriate for children/family movie night.
 * Include profile pictures for user. 
-* The ability to share pizza-movie pairings on social media.
